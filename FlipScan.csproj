@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Manifest fields (packed into FlipScan.json by DalamudPackager) -->
+    <Author>cheechee</Author>
+    <Name>Flip Scan</Name>
+    <Punchline>Check Universalis market-board flips in-game.</Punchline>
+    <Description>Scans Universalis for items that are cheap on Chaos/Light worlds and profitable to list on Cerberus (or any world you pick). Shows buy price, units available, list price, net profit after tax, sales velocity and risk. Command: /pflip</Description>
+    <Tags>universalis;market;flip;trading;marketboard</Tags>
+  </PropertyGroup>
+</Project>
