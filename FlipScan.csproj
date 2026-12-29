@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <!-- Manifest fields (packed into FlipScan.json by DalamudPackager) -->
-    <Author>cheechee</Author>
+    <Author>cheebers</Author>
     <Name>Flip Scan</Name>
     <Punchline>Check Universalis market-board flips in-game.</Punchline>
     <Description>Scans Universalis for items that are cheap on Chaos/Light worlds and profitable to list on Cerberus (or any world you pick). Shows buy price, units available, list price, net profit after tax, sales velocity and risk. Command: /pflip</Description>
